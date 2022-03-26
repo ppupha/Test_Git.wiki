@@ -1,1 +1,0 @@
-* [Link](https://github.com/ppupha/Test_Git/wiki/A-New-Page)
